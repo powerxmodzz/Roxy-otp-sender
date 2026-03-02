@@ -1,0 +1,1 @@
+web: python power_modz_otp_bot.py
